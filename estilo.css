@@ -1,0 +1,129 @@
+@charset "utf-8";
+
+body{
+    background-color: #0c1014;
+    color: white;
+    width: 90%;
+    max-width: 960px;
+    margin: 0 auto;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.titulo{
+    font-size: 62px;
+    text-transform: uppercase; /*deixa a fonte toda maiuscula */
+    text-align: center;
+    margin: 46px 0;
+
+}
+
+.topo{
+    display: flex; 
+    background-color: #05080a;
+    padding: 16px; /*margin interna */
+    justify-content: space-between; /* lista para o canto direito */
+    align-items: center; /* centralizar o texto */
+
+}
+
+.logo{
+    font-size: 36px;
+    text-transform: uppercase; /* deixa tudo em maiusculo */
+    margin-left: 16px;
+    letter-spacing: 2px; /* separar as letras */
+
+}
+
+.menu ul{
+    display: flex; /* para fazer a quebra da linha */
+    gap: 16px; 
+    list-style-type: none; /* para tirar os pontos da lista*/
+    font-size: 18px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none; /* para tirar as linhas de link */
+    padding: 14px;
+    border-radius: 6px;
+
+}
+
+.menu a:hover{
+    text-decoration: none;
+}
+
+a.nav--active{
+    background-color: #cbe300;
+    color: #0c1014;
+    pointer-events: none; /* desativar a maozinha de click */
+
+}
+
+.preço{
+    display: flex;
+    gap: 16px; /* espaçamento das colunas */ 
+}
+
+.plano{
+    flex: 1;
+    background-color: #1f262c;
+    padding: 30px;
+    border-radius: 6px; /* arredondar a borda da caixa */
+    box-shadow: 0 5px 15px -6px black;
+    display: flex;
+    flex-direction: column; /* ajuste da coluna */
+
+}
+
+.titulo-plan{
+    text-transform: uppercase;
+    border-bottom: 2px solid #cbe300;
+    margin-top: 0;
+    padding-bottom: 10px; /* espaço da letra e da linha amarela*/
+    letter-spacing: 2px; /* espaçamento das letras */
+
+}
+
+.plano p{
+    margin-top: 0;
+}
+
+.plan-preço{
+    font-size: 34px;
+}
+
+.features{
+    margin: 0 0 35px;
+    color: #b5b5b5;
+    padding-left: 16px;
+    line-height: 1.8; /* altura/espaçamento das linhas */
+    flex: 1; /* para alinhar o link */
+    
+}
+
+.features li::marker{
+    color: #cbe300;
+
+}
+
+.plan-cta{
+    text-decoration: none;
+    background-color: #cbe300;
+    color: #0c1014;
+    border-radius: 6px;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: bold; /* altera no peso da fonte*/
+    padding: 16px 10px;
+    text-align: center;
+}
+
+.plan-cta:hover{
+    outline: 2px solid #cbe300;
+    background-color: transparent;
+    color: white;
+}
+
+
+
